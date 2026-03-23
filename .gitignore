@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+apps/ml-api/uploads/
+apps/ml-api/outputs/
+runs/
+ml/runs/
+ml/data/
+ml/verifier_data/
+ml/verifier_source/
+*.pt
+*.zip
+.env
+.DS_Store
